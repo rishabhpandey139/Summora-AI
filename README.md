@@ -89,7 +89,7 @@ A modern Android experience built with Jetpack Compose and Material 3 with dark 
 
 <img src=".github/screenshots/home.jpeg" width="30%" alt="Summora AI Home Screen"/>
 <img src=".github/screenshots/history.jpeg" width="30%" alt="Summora AI History Screen"/>
-<img src=".github/screenshots/settings.jpeg" width="30%" alt="Summora AI Settings Screen"/>
+<img src=".github/screenshots/setting.jpeg" width="30%" alt="Summora AI Settings Screen"/>
 
 </div>
 
