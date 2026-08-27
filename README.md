@@ -1,111 +1,379 @@
 <div align="center">
-  <img src=".github/logo.png" width="160" height="160" align="center">
-  
-  # Summary You
 
-  **Summarize YouTube Videos, Articles, Images and Documents with AI**
+<img src=".github/logo.png" width="160" height="160" alt="Summora AI Logo">
 
-  [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE.txt)
-  [![Android](https://img.shields.io/badge/Platform-Android-green.svg)](https://developer.android.com)
-  [![Kotlin](https://img.shields.io/badge/Kotlin-2.3-purple.svg)](https://kotlinlang.org)
-  [![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-Material_3-4285F4.svg)](https://developer.android.com/jetpack/compose)
+# ✨ Summora AI
+
+### Transform Content into Instant Insights
+
+**An AI-powered Android application for summarizing YouTube videos, web articles, documents, and images using modern Large Language Models.**
+
+> Built and customized as a portfolio project by **Rishabh Pandey**, focused on modern Android development, AI integration, and scalable application architecture.
+
+[![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android\&logoColor=white)](https://developer.android.com)
+[![Kotlin](https://img.shields.io/badge/Kotlin-2.3-7F52FF?logo=kotlin\&logoColor=white)](https://kotlinlang.org)
+[![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4)](https://developer.android.com/jetpack/compose)
+[![License](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](LICENSE.txt)
+
 </div>
 
 ---
 
-## 📱 Screenshots
+## 🚀 About The Project
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/talosross/SummaryYou@refs/heads/master/.github/screenshots/screen1.webp" width="24%" alt="Home Screen"/>
-  <img src="https://cdn.jsdelivr.net/gh/talosross/SummaryYou@refs/heads/master/.github/screenshots/screen2.webp" width="24%" alt="Share Feature"/>
-  <img src="https://cdn.jsdelivr.net/gh/talosross/SummaryYou@refs/heads/master/.github/screenshots/screen3.webp" width="24%" alt="History"/>
-</div>
+**Summora AI** is a modern AI-powered Android application designed to help users quickly understand and extract insights from different types of content.
 
-## ⬇️ Download
+The application can process and summarize:
 
-<a href='https://play.google.com/store/apps/details?id=com.talosross.summaryyou'><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png' width='240'/></a>
+* 🎬 **YouTube Videos**
+* 🌐 **Web Articles**
+* 📄 **Documents**
+* 🖼️ **Images using OCR**
 
-You can also grab the FOSS APK from [GitHub Releases](https://github.com/talosross/SummaryYou/releases).
+Users can connect their preferred AI provider, select a model, customize summary length, and generate intelligent summaries from multiple content sources.
+
+This project demonstrates modern Android development using **Kotlin, Jetpack Compose, MVVM principles, dependency injection, local storage, networking, and AI/LLM integration**.
+
+---
 
 ## ✨ Features
 
-- 🎬 **YouTube & BiliBili** — Summarize videos via transcript/subtitle extraction
-- 🌐 **Articles** — Extract and summarize any web article
-- 📄 **Documents & Images** — Summarize PDFs, text files, and images (OCR)
-- 📏 **Adjustable Length** — Short, medium, or long summaries
-- 🔊 **Text-to-Speech** — Listen to your summaries
-- 📋 **Instant Summary** — Summarize directly from the share sheet
-- 📜 **History** — Browse, search, and manage past summaries
-- 🔒 **Paywall Detection** — Warns you when content is behind a paywall
-- 🎨 **Material 3 Expressive** — Dynamic color theming & OLED dark mode
-- 🌍 **12 Languages** — AR, CS, DE, EN, ES, FR, IT, JA, PT, TR, UK, ZH
+### 🎬 YouTube Video Summarization
 
-## 🤖 Supported LLM Providers
+Extract transcripts or subtitles from supported videos and transform them into AI-generated summaries.
 
-Bring Your Own Key (BYOK) — use any of these providers with your own API key:
+### 🌐 Article Summarization
 
-| Provider | Notes |
-|----------|-------|
-| **OpenAI** | GPT-4.1, GPT-5, o3, o4-mini, … |
-| **Google Gemini** | Gemini 2.0 Flash, 2.5 Pro, … |
-| **Anthropic Claude** | Claude 3.5 Sonnet, Opus 4, … |
-| **DeepSeek** | DeepSeek Chat & Reasoner |
-| **Mistral** | Mistral AI models |
-| **Qwen** | Alibaba Qwen models |
-| **OpenRouter** | Access 100+ models via one key |
-| **Ollama** | Run local models (Llama, Gemma, …) |
+Extract readable content from web articles and generate concise insights.
 
-All providers support **custom model names** for new/unlisted models.
+### 📄 Document Summarization
 
-> The **Play Store version** also includes a built-in provider (no key required, paid).
+Process supported documents and text-based files to generate intelligent summaries.
 
-## 🏗️ Build Flavors
+### 🖼️ Image OCR
 
-| | **Play Store** | **FOSS** |
-|---|---|---|
-| **LLM Access** | Built-in provider (paid) + BYOK | BYOK only |
-| **ML Kit** | Google Play Services (smaller APK) | Bundled model (larger APK) |
-| **Distribution** | Google Play | GitHub Releases |
-| **App ID** | `com.talosross.summaryyou` | `com.talosross.summaryyou.foss` |
-| **Google Play Services** | Required | Not required |
-| **Build** | — | `./gradlew assembleFossDebug` |
+Extract text from images using OCR and generate AI-powered summaries.
 
-> **Note:** The Play Store flavor requires proprietary signing keys and Google Play Services configuration that are not included in this repository.
+### 🤖 Multiple AI Providers
 
-## 🛠️ Tech Stack
+Connect different Large Language Model providers using your own API key.
 
-- **Kotlin 2.3** with **Jetpack Compose** & **Material 3 Expressive**
-- **Hilt** for dependency injection
-- **Room** for local history database
-- **Ktor** for networking
-- **Koog Agents** for LLM integration
-- **Coil** for image loading
-- **Navigation Compose** with type-safe routes
+### 📏 Custom Summary Length
 
-## 🏗️ Building from Source
+Generate summaries based on your preferred level of detail:
+
+* Short
+* Medium
+* Long
+
+### 🔊 Text-to-Speech
+
+Listen to generated summaries directly inside the application.
+
+### 📋 Share Sheet Integration
+
+Share supported content from other Android applications directly to Summora AI.
+
+### 📜 Summary History
+
+Store, search, and manage previously generated summaries.
+
+### 🌙 Modern Material 3 UI
+
+A modern Android experience built with Jetpack Compose and Material 3 with dark mode support.
+
+---
+## 📱 Screenshots
+
+<div align="center">
+
+<img src=".github/screenshots/home.jpeg" width="30%" alt="Summora AI Home Screen"/>
+<img src=".github/screenshots/history.jpeg" width="30%" alt="Summora AI History Screen"/>
+<img src=".github/screenshots/settings.jpeg" width="30%" alt="Summora AI Settings Screen"/>
+
+</div>
+
+<div align="center">
+
+|            🏠 Home            |         📜 History        |               ⚙️ Settings              |
+| :---------------------------: | :-----------------------: | :------------------------------------: |
+| Explore and summarize content | Access previous summaries | Configure AI providers and preferences |
+
+</div>
+
+
+
+> Screenshots represent the current implementation of Summora AI.
+
+---
+
+# 🛠️ Tech Stack
+
+## 📱 Android Development
+
+* **Kotlin**
+* **Jetpack Compose**
+* **Material 3**
+* **Navigation Compose**
+* **Kotlin Coroutines**
+* **Flow**
+
+## 🏗️ Architecture & Design
+
+* **MVVM Architecture**
+* **Repository Pattern**
+* **Dependency Injection**
+* **Separation of Concerns**
+* **Scalable Application Structure**
+
+## 💾 Data & Networking
+
+* **Room Database**
+* **Ktor**
+* Local persistence
+* API integration
+
+## 🤖 AI & Content Processing
+
+* **Koog Agents**
+* Multiple LLM providers
+* OCR support
+* Text-to-Speech
+* Transcript and content processing
+
+## 📚 Key Libraries
+
+| Library                | Purpose                            |
+|------------------------|------------------------------------|
+| **Jetpack Compose**    | Modern declarative UI              |
+| **Hilt**               | Dependency Injection               |
+| **Room**               | Local database and history storage |
+| **Ktor**               | Networking                         |
+| **Koog**               | AI and LLM integration             |
+| **Coil**               | Image loading                      |
+| **Navigation Compose** | Application navigation             |
+
+---
+
+# 🤖 Supported AI Providers
+
+Summora AI follows a **Bring Your Own Key (BYOK)** approach.
+
+| Provider         | Support |
+|------------------|:-------:|
+| OpenAI           |    ✅    |
+| Google Gemini    |    ✅    |
+| Anthropic Claude |    ✅    |
+| DeepSeek         |    ✅    |
+| Mistral AI       |    ✅    |
+| Qwen             |    ✅    |
+| OpenRouter       |    ✅    |
+| Ollama           |    ✅    |
+
+Users can configure their preferred provider, API key, and model directly within the application.
+
+> 🔐 API keys should never be committed to version control.
+
+---
+
+# 🏗️ Project Architecture
+
+Summora AI follows modern Android development practices with clear separation between application layers and responsibilities.
+
+```text
+📦 Summora-AI
+│
+├── 📂 app
+│   │
+│   ├── 📂 data
+│   │   ├── 📂 local
+│   │   ├── 📂 remote
+│   │   └── 📂 repository
+│   │
+│   ├── 📂 domain
+│   │   ├── 📂 model
+│   │   ├── 📂 repository
+│   │   └── 📂 usecase
+│   │
+│   ├── 📂 presentation
+│   │   ├── 📂 screens
+│   │   ├── 📂 components
+│   │   └── 📂 viewmodel
+│   │
+│   └── 📂 di
+│
+├── 📂 .github
+│   ├── 📂 screenshots
+│   └── 📜 logo.png
+│
+├── 📜 README.md
+└── 📜 LICENSE.txt
+```
+
+> The exact internal package structure may evolve as the application grows.
+
+---
+
+# ⚙️ Getting Started
+
+## Prerequisites
+
+Before building the project, make sure you have:
+
+* Android Studio
+* JDK compatible with the project configuration
+* Android SDK
+* Internet connection for Gradle dependencies
+
+## Clone the Repository
+git clone https://github.com/rishabhpandey139/Summora-AI.git
+cd Summora-AI
+
+
+## Open in Android Studio
+
+1. Open **Android Studio**
+2. Select **Open**
+3. Choose the `Summora-AI` project folder
+4. Allow Gradle to sync
+5. Connect an Android device or start an emulator
+6. Run the application
+
+## Build from Command Line
+
+For the available FOSS flavor:
 
 ```bash
-git clone https://github.com/talosross/SummaryYou.git
-cd SummaryYou
 ./gradlew assembleFossDebug
 ```
 
-The APK will be at `app/build/outputs/apk/foss/debug/`.
+The generated APK will be available inside:
 
-## ⭐ Star History
+```text
+app/build/outputs/apk/
+```
 
-![Star History Chart](https://api.star-history.com/svg?repos=talosross/SummaryYou&type=Timeline)
+---
 
-## 🙏 Credits
+# 🔑 API Configuration
 
-- **[kid1412621/NanoNova](https://github.com/kid1412621/SummaryExpressive)** — Major thanks for the [Summary Expressive](https://github.com/kid1412621/SummaryExpressive) fork, which introduced Material 3 Expressive UI, multi-provider LLM support, and significant architectural improvements. The codebase was merged back into this repository in 2026.
-- UI inspiration from [Seal](https://github.com/JunkFood02/Seal)
-- [Material color utilities](https://github.com/material-foundation/material-color-utilities)
+Summora AI supports a **Bring Your Own Key (BYOK)** workflow.
 
-## 📄 License
+To configure an AI provider:
 
-This project is licensed under the **[GNU General Public License v3.0](LICENSE.txt)**.
+1. Open the application.
+2. Navigate to the provider or settings section.
+3. Select your preferred AI provider.
+4. Enter your API key.
+5. Choose a supported model.
+6. Start generating summaries.
 
-<div align="right">
-  <a href="#summary-you">👆 Scroll to top</a>
+> ⚠️ Never upload API keys, secrets, or personal credentials to GitHub.
+
+---
+
+# 🧠 Engineering Highlights
+
+This project demonstrates practical experience with:
+
+* Modern Android development using **Kotlin**
+* Declarative UI development using **Jetpack Compose**
+* State management with **Coroutines and Flow**
+* Dependency Injection using **Hilt**
+* Local persistence using **Room**
+* Networking using **Ktor**
+* Navigation using **Navigation Compose**
+* AI and **LLM integration**
+* Multi-provider AI configuration
+* OCR and text extraction
+* Processing multiple content types
+* Local summary history management
+* Material 3 UI and dark mode support
+* Scalable Android application architecture
+
+---
+
+# 🎯 Project Goals
+
+Summora AI was customized and maintained as a portfolio project to explore and demonstrate:
+
+* AI-powered Android applications
+* Real-world LLM integration
+* Modern Kotlin development
+* Jetpack Compose UI development
+* Local data persistence
+* Dependency injection
+* API and networking concepts
+* Handling different content sources within a single application
+
+---
+
+# 🛣️ Future Improvements
+
+* [ ] Improve offline capabilities
+* [ ] Add more AI providers
+* [ ] Add additional document formats
+* [ ] Improve export
+* [ ] Add more summary customization options
+* [ ] Improve automated test coverage
+* [ ] Improve accessibility support
+* [ ] Add performance monitoring
+* [ ] Enhance error handling and retry mechanisms
+
+---
+
+# 👨‍💻 Developer
+
+### Rishabh Pandey
+
+Android Developer focused on:
+
+**Kotlin • Jetpack Compose • Android Architecture • APIs • AI/LLMs**
+
+🔗 GitHub: [@rishabhpandey139](https://github.com/rishabhpandey139)
+
+---
+
+# 🙏 Credits & Open-Source Attribution
+
+Summora AI is a customized portfolio implementation based on the open-source **SummaryYou** project created by **talosross**.
+
+The original project provided the foundation for this implementation. This version has been customized, configured, and documented by **Rishabh Pandey** for learning and portfolio purposes.
+
+### Original Project
+
+[SummaryYou — talosross](https://github.com/talosross/SummaryYou)
+
+### Additional Credits
+
+* **NanoNova / SummaryExpressive**
+* **Seal** — UI inspiration
+* **Material Color Utilities**
+
+All applicable original credits and licensing terms are preserved.
+
+---
+
+# 📄 License
+
+This project is licensed under the **GNU General Public License v3.0**.
+
+See [LICENSE.txt](LICENSE.txt) for more information.
+
+---
+
+<div align="center">
+
+## ⭐ Transform Content into Instant Insights
+
+### 👨‍💻 Developed & Customized by Rishabh Pandey
+
+**Kotlin • Jetpack Compose • AI/LLMs • Modern Android Development**
+
+If you find this project interesting, consider giving it a ⭐.
+
+<br>
+
+<a href="#-summora-ai">⬆ Back to Top</a>
+
 </div>

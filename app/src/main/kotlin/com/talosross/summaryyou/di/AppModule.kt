@@ -86,9 +86,9 @@ object AppModule {
                 json(Json { ignoreUnknownKeys = true })
             }
             install(HttpTimeout) {
-                requestTimeoutMillis = 60_000
-                connectTimeoutMillis = 15_000
-                socketTimeoutMillis = 60_000
+                requestTimeoutMillis = 60_0000
+                connectTimeoutMillis = 15_0000
+                socketTimeoutMillis = 60_0000
             }
             install(HttpRequestRetry) {
                 retryOnServerErrors(maxRetries = 2)

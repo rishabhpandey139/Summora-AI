@@ -21,6 +21,7 @@ android {
         applicationId = "com.talosross.summaryyou"
         minSdk = 28
         targetSdk = 36
+        //noinspection HighAppVersionCode,HighAppVersionCode
         versionCode = 2026040412
         versionName = "2.0.1"
 

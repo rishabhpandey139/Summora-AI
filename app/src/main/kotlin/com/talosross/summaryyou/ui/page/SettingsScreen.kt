@@ -532,31 +532,11 @@ private fun SettingsContent(
                     supportingContent = { Text(stringResource(id = R.string.tutorialDescription)) },
                 )
 
-                ListItem(
-                    modifier = Modifier
-                        .clickable {
-                            val url =
-                                "https://play.google.com/store/apps/details?id=com.talosross.summaryyou"
-                            val intent = Intent(Intent.ACTION_VIEW, url.toUri())
-                            context.startActivity(intent)
-                        }
-                        .fillMaxWidth(),
-                    colors = ListItemDefaults.colors(containerColor = Color.Transparent),
-                    headlineContent = { Text(stringResource(id = R.string.googlePlay)) },
-                    leadingContent = {
-                        Icon(
-                            Icons.Rounded.StarRate,
-                            contentDescription = "Rate app",
-                            modifier = Modifier.size(24.dp)
-                        )
-                    },
-                    supportingContent = { Text(stringResource(id = R.string.googlePlayDescription)) },
-                )
 
                 ListItem(
                     modifier = Modifier
                         .clickable {
-                            val url = "https://github.com/talosross/SummaryYou"
+                            val url = "https://github.com/rishabhpandey139/Summora-AI"
                             val intent = Intent(Intent.ACTION_VIEW, url.toUri())
                             context.startActivity(intent)
                         }
